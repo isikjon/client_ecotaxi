@@ -4,7 +4,7 @@ import '../utils/phone_utils.dart';
 
 class DevinoSmsService {
   static const String _baseUrl = 'https://phoneverification.devinotele.com';
-  static const String _apiKey = '8YF4D4R8k094r8uR3nwiEnsRuwIXRW67';
+  static const String _apiKey = String.fromEnvironment('DEVINO_API_KEY');
 
   static DevinoSmsService? _instance;
   static DevinoSmsService get instance => _instance ??= DevinoSmsService._();

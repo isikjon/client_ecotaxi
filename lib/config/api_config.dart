@@ -60,7 +60,7 @@ class ApiConfig {
   static const bool enableDebugMode = true;
   
   // Google Maps API
-  static const String googleMapsApiKey = 'AIzaSyCgctqtqKOus6A6cDJaOBqsyo4-3r3zuQA';
+  static const String googleMapsApiKey = String.fromEnvironment('GOOGLE_MAPS_API_KEY');
   
   // Метод для быстрого переключения режимов (для отладки)
   static void switchToDevelopment() {
